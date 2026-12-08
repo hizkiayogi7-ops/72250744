@@ -1,0 +1,33 @@
+/* assets/css/style.css */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #212529;
+}
+.campus-banner {
+    background-color: #0d3b66;
+    color: #ffffff;
+}
+.campus-banner .subtitle {
+    color: #dbeafe;
+    font-size: 0.78rem;
+}
+.nav-wireframe .nav-link {
+    color: #1e293b;
+    font-size: 0.92rem;
+    padding: 0.45rem 0.75rem;
+}
+.nav-wireframe .nav-link:hover {
+    color: #0d6efd;
+}
+.nav-wireframe .nav-link.active {
+    color: #0d6efd;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+.card-wireframe {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #ffffff;
+}
